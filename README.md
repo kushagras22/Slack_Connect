@@ -49,7 +49,7 @@ A full-stack application that allows users to schedule and send messages to Slac
 - **MongoDB** (local installation or MongoDB Atlas)
 - **Slack App** with OAuth permissions
 
-## 🔧 Setup Instructions
+##  Setup Instructions
 
 ### 1. Clone the Repository
 
